@@ -1,0 +1,11 @@
+# 运行态数据与缓存
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+temp_images/
+logs/
+# 凭据
+.env
+config_local.py
